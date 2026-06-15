@@ -1,0 +1,6 @@
+{
+  "name": "Birthday Wishes",
+  "description": "An interactive, personalized birthday wishing application featuring custom gender-based themes, interactive candles, and AI-powered custom wish generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
