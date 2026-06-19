@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import { motion } from "motion/react";
+import { Analytics } from '@vercel/analytics/react';
 import { Gender, BannerSkin, WishVibe, GreetingConfig } from "./types";
 import { audioSynth } from "./utils/audio";
 import Confetti from "./components/Confetti";
@@ -1355,6 +1356,7 @@ export default function App() {
           onComplete={() => setShowFireworks(false)}
         />
       )}
+      <Analytics />
     </div>
   );
 }
